@@ -1,0 +1,6 @@
+{
+  "name": "TMCO Fleet & Logistics Command Center",
+  "description": "Enterprise OS-inspired Smart Logistics & Fleet Command Center for TMCO (Fakher Holding), featuring bilingual FA/EN support, Cloudflare AI reporting, live corridor telemetry, weather & road intelligence, smart dispatch matching, electronic waybills, and field support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
